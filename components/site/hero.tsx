@@ -1,5 +1,6 @@
 import { ArrowRight, Gauge, ShieldCheck, Zap } from 'lucide-react'
 import Link from 'next/link'
+import { APP_URL } from '@/lib/app-url'
 import { NeuralOrb } from './neural-orb'
 
 const providers = ['Anthropic', 'OpenAI', 'Google', 'Mistral', 'DeepSeek']
@@ -41,14 +42,14 @@ export function Hero() {
 
           <div className="animate-fade-up flex flex-wrap items-center gap-3" style={{ animationDelay: '240ms' }}>
             <Link
-              href="/signup"
+              href={`${APP_URL}/signup`}
               className="group inline-flex h-11 items-center gap-2 rounded-full bg-inverse px-5 text-sm font-medium text-inverse-foreground transition-all hover:-translate-y-0.5"
             >
               Get started free
               <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
             </Link>
             <Link
-              href="/dashboard"
+              href={`${APP_URL}/dashboard`}
               className="inline-flex h-11 items-center rounded-full border border-border bg-card px-5 text-sm font-medium transition-colors hover:bg-accent"
             >
               Explore the console
