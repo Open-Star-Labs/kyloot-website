@@ -2,6 +2,7 @@ import Image from 'next/image'
 import { ArrowRight, AtSign, Code2, Users } from 'lucide-react'
 import Link from 'next/link'
 import { Logo } from '@/components/logo'
+import { APP_URL } from '@/lib/app-url'
 
 const columns = [
   { title: 'Product', links: ['Platform', 'Models', 'Pricing', 'Changelog'] },
@@ -22,7 +23,7 @@ export function Footer() {
               <p className="text-sm leading-relaxed opacity-75">2 million free tokens. No credit card. Production-ready in minutes.</p>
             </div>
             <Link
-              href="/signup"
+              href={`${APP_URL}/signup`}
               className="group inline-flex h-11 shrink-0 items-center gap-2 rounded-full bg-background px-5 text-sm font-medium text-foreground transition-transform hover:-translate-y-0.5"
             >
               Get started
