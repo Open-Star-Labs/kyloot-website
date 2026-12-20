@@ -6,12 +6,13 @@ import { useEffect, useState } from 'react'
 import { Logo } from '@/components/logo'
 import { ThemeToggle } from '@/components/theme-toggle'
 import { cn } from '@/lib/utils'
+import { APP_URL } from '@/lib/app-url'
 
 const links = [
   { href: '#features', label: 'Platform', icon: Sparkles },
   { href: '#models', label: 'Models', icon: Boxes },
   { href: '#pricing', label: 'Pricing', icon: CreditCard },
-  { href: '/dashboard/api', label: 'Docs', icon: BookOpen },
+  { href: `${APP_URL}/dashboard/api`, label: 'Docs', icon: BookOpen },
 ]
 
 export function Navbar() {
@@ -52,13 +53,13 @@ export function Navbar() {
         <div className="hidden items-center gap-2 md:flex">
           <ThemeToggle />
           <Link
-            href="/login"
+            href={`${APP_URL}/login`}
             className="rounded-full px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-accent"
           >
             Sign in
           </Link>
           <Link
-            href="/signup"
+            href={`${APP_URL}/signup`}
             className="group inline-flex items-center gap-1.5 rounded-full bg-inverse px-4 py-2 text-sm font-medium text-inverse-foreground transition-transform hover:-translate-y-px"
           >
             Get started
@@ -98,11 +99,11 @@ export function Navbar() {
             ))}
           </ul>
           <div className="flex flex-col gap-2">
-            <Link href="/login" className="rounded-full border border-border px-4 py-3 text-center text-sm font-medium">
+            <Link href={`${APP_URL}/login`} className="rounded-full border border-border px-4 py-3 text-center text-sm font-medium">
               Sign in
             </Link>
             <Link
-              href="/signup"
+              href={`${APP_URL}/signup`}
               className="rounded-full bg-inverse px-4 py-3 text-center text-sm font-medium text-inverse-foreground"
             >
               Get started
