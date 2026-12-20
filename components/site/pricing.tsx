@@ -4,6 +4,7 @@ import { Check } from 'lucide-react'
 import Link from 'next/link'
 import { useState } from 'react'
 import { cn } from '@/lib/utils'
+import { APP_URL } from '@/lib/app-url'
 import { SectionHeading } from './section-heading'
 
 const plans = [
@@ -103,7 +104,7 @@ export function Pricing() {
                   )}
                 </p>
                 <Link
-                  href={plan.monthly === null ? '#' : '/signup'}
+                  href={plan.monthly === null ? '#' : `${APP_URL}/signup`}
                   className={cn(
                     'inline-flex h-11 items-center justify-center rounded-full text-sm font-medium transition-all',
                     plan.featured
