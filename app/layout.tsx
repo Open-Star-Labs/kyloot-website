@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     template: '%s · KYLOT',
   },
   description:
-    'The official project website for KYLOT by Open Star Labs. KYLOT is in development.',
+    'Project website for KYLOT, a project by Open Star Labs. Currently in development.',
   icons: {
     icon: [
       { url: '/icon-light-32x32.png', media: '(prefers-color-scheme: light)' },
