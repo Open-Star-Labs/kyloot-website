@@ -1,17 +1,15 @@
 'use client'
 
-import { ArrowRight, BookOpen, Boxes, Menu, Sparkles, X } from 'lucide-react'
+import { Info, Menu, X } from 'lucide-react'
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
 import { Logo } from '@/components/logo'
 import { ThemeToggle } from '@/components/theme-toggle'
 import { cn } from '@/lib/utils'
-import { APP_URL } from '@/lib/app-url'
 
 const links = [
-  { href: '#features', label: 'Platform', icon: Sparkles },
-  { href: '#models', label: 'Models', icon: Boxes },
-  { href: `${APP_URL}/dashboard/api`, label: 'Docs', icon: BookOpen },
+  { href: '#about', label: 'About', icon: Info },
+  { href: '#status', label: 'Project status', icon: Info },
 ]
 
 export function Navbar() {
@@ -51,19 +49,7 @@ export function Navbar() {
 
         <div className="hidden items-center gap-2 md:flex">
           <ThemeToggle />
-          <Link
-            href={`${APP_URL}/login`}
-            className="rounded-full px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-accent"
-          >
-            Sign in
-          </Link>
-          <Link
-            href={`${APP_URL}/signup`}
-            className="group inline-flex items-center gap-1.5 rounded-full bg-inverse px-4 py-2 text-sm font-medium text-inverse-foreground transition-transform hover:-translate-y-px"
-          >
-            Get started
-            <ArrowRight className="size-3.5 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
-          </Link>
+          <Link href="#status" className="rounded-full bg-inverse px-4 py-2 text-sm font-medium text-inverse-foreground">In development</Link>
         </div>
 
         <div className="flex items-center gap-2 md:hidden">
@@ -97,17 +83,7 @@ export function Navbar() {
               </li>
             ))}
           </ul>
-          <div className="flex flex-col gap-2">
-            <Link href={`${APP_URL}/login`} className="rounded-full border border-border px-4 py-3 text-center text-sm font-medium">
-              Sign in
-            </Link>
-            <Link
-              href={`${APP_URL}/signup`}
-              className="rounded-full bg-inverse px-4 py-3 text-center text-sm font-medium text-inverse-foreground"
-            >
-              Get started
-            </Link>
-          </div>
+          <Link href="#status" onClick={() => setOpen(false)} className="rounded-full bg-inverse px-4 py-3 text-center text-sm font-medium text-inverse-foreground">Project in development</Link>
         </div>
       )}
     </header>
