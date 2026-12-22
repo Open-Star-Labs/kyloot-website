@@ -14,11 +14,11 @@ export const metadata: Metadata = {
     'Project website for KYLOT, a project by Open Star Labs. Currently in development.',
   icons: {
     icon: [
-      { url: '/icon-light-32x32.png', media: '(prefers-color-scheme: light)' },
-      { url: '/icon-dark-32x32.png', media: '(prefers-color-scheme: dark)' },
-      { url: '/icon.svg', type: 'image/svg+xml' },
+      { url: '/kyloot-website/icon-light-32x32.png', media: '(prefers-color-scheme: light)' },
+      { url: '/kyloot-website/icon-dark-32x32.png', media: '(prefers-color-scheme: dark)' },
+      { url: '/kyloot-website/icon.svg', type: 'image/svg+xml' },
     ],
-    apple: '/apple-icon.png',
+    apple: '/kyloot-website/apple-icon.png',
   },
 }
 
