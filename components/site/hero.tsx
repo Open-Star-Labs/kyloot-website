@@ -1,4 +1,4 @@
-import { ArrowRight, Gauge, ShieldCheck, Zap } from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
 import Link from 'next/link'
 import { APP_URL } from '@/lib/app-url'
 import { NeuralOrb } from './neural-orb'
@@ -21,7 +21,7 @@ export function Hero() {
             <span className="rounded-full bg-highlight px-2 py-0.5 text-xs font-semibold text-highlight-foreground">
               New
             </span>
-            Claude Sonnet 5.5 and GPT-5.2 now live
+            One workspace for leading AI models
             <ArrowRight className="size-3.5" aria-hidden="true" />
           </Link>
 
@@ -56,58 +56,11 @@ export function Hero() {
             </Link>
           </div>
 
-          <dl
-            className="animate-fade-up mt-1 flex flex-wrap gap-x-7 gap-y-3 text-xs text-muted-foreground"
-            style={{ animationDelay: '320ms' }}
-          >
-            <div className="flex items-center gap-2">
-              <Zap className="size-4 text-highlight" aria-hidden="true" />
-              <dt className="sr-only">Latency</dt>
-              <dd>Sub-200ms routing</dd>
-            </div>
-            <div className="flex items-center gap-2">
-              <ShieldCheck className="size-4 text-foreground/65" aria-hidden="true" />
-              <dt className="sr-only">Compliance</dt>
-              <dd>SOC 2 Type II</dd>
-            </div>
-            <div className="flex items-center gap-2">
-              <Gauge className="size-4 text-foreground/65" aria-hidden="true" />
-              <dt className="sr-only">Uptime</dt>
-              <dd>99.99% uptime SLA</dd>
-            </div>
-          </dl>
         </div>
 
         <div className="site-hero__visual relative mx-auto aspect-square w-full max-w-[520px] overflow-hidden">
           <NeuralOrb className="animate-fade-up opacity-80" />
 
-          <div
-            className="site-hero__floating-card animate-float absolute top-[14%] left-[4%] hidden p-3 sm:block"
-            aria-hidden="true"
-          >
-            <p className="text-xs text-muted-foreground">Routed to</p>
-            <p className="font-mono text-sm font-medium">claude-sonnet-5.5</p>
-            <div className="mt-2 flex items-center gap-1.5 text-xs text-muted-foreground">
-              <span className="size-1.5 rounded-full bg-highlight" />
-              142 tok/s · 184ms
-            </div>
-          </div>
-
-          <div
-            className="site-hero__floating-card animate-float absolute right-[4%] bottom-[12%] hidden w-52 p-3 sm:block"
-            style={{ animationDelay: '-3s' }}
-            aria-hidden="true"
-          >
-            <div className="flex items-center justify-between text-xs text-muted-foreground">
-              <span>Cost saved this month</span>
-              <span className="font-medium text-highlight">-38%</span>
-            </div>
-            <div className="mt-2.5 flex h-8 items-end gap-1">
-              {[40, 55, 35, 70, 50, 85, 62, 92].map((h, i) => (
-                <span key={i} className="flex-1 rounded-sm bg-foreground/70" style={{ height: `${h}%` }} />
-              ))}
-            </div>
-          </div>
         </div>
       </div>
 
