@@ -8,11 +8,11 @@ const geist = Geist({ subsets: ['latin'], variable: '--font-geist' })
 
 export const metadata: Metadata = {
   title: {
-    default: 'Arcline — One platform for every frontier model',
-    template: '%s · Arcline',
+    default: 'KYLOT — One workspace for AI',
+    template: '%s · KYLOT',
   },
   description:
-    'Arcline gives teams a single API, chat workspace, and control plane for the world’s leading AI models — with routing, observability, and enterprise-grade security built in.',
+    'KYLOT brings AI models and tools together in one workspace.',
   generator: 'v0.app',
   icons: {
     icon: [
