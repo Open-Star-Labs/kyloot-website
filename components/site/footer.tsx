@@ -23,7 +23,7 @@ export function Footer() {
             </div>
           </div>
           <p className="border-t border-border pt-6 text-xs text-muted-foreground">
-            © 2026 Open Star Labs.
+            Open Star Labs · KYLOT
           </p>
         </div>
       </div>
