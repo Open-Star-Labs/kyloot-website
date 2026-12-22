@@ -5,7 +5,7 @@ import { Logo } from '@/components/logo'
 import { APP_URL } from '@/lib/app-url'
 
 const columns = [
-  { title: 'Product', links: ['Platform', 'Models', 'Pricing', 'Changelog'] },
+  { title: 'Product', links: ['Platform', 'Models', 'Changelog'] },
   { title: 'Developers', links: ['Documentation', 'API reference', 'SDKs', 'Status'] },
   { title: 'Company', links: ['About', 'Careers', 'Customers', 'Contact'] },
   { title: 'Legal', links: ['Privacy', 'Terms', 'Security', 'DPA'] },
@@ -20,7 +20,7 @@ export function Footer() {
           <div className="relative flex flex-col items-start justify-between gap-7 md:flex-row md:items-center">
             <div className="flex max-w-xl flex-col gap-3">
               <h2 className="text-2xl font-semibold text-balance md:text-3xl">Build on every model, starting today.</h2>
-              <p className="text-sm leading-relaxed opacity-75">2 million free tokens. No credit card. Production-ready in minutes.</p>
+              <p className="text-sm leading-relaxed opacity-75">Explore a unified workspace for AI models and tools.</p>
             </div>
             <Link
               href={`${APP_URL}/signup`}
@@ -36,7 +36,7 @@ export function Footer() {
           <div className="flex flex-col gap-4">
             <Logo />
             <p className="max-w-xs text-sm leading-relaxed text-muted-foreground">
-              The control plane for production AI. Built in Berlin, San Francisco, and Montréal.
+              A unified AI workspace by Open Star Labs.
             </p>
             <div className="flex gap-2">
               {[
@@ -73,10 +73,6 @@ export function Footer() {
 
         <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-border pt-7 text-sm text-muted-foreground md:flex-row md:items-center">
           <p>© 2026 Kyloot. All rights reserved.</p>
-          <p className="inline-flex items-center gap-2">
-            <span className="size-2 rounded-full bg-highlight" aria-hidden="true" />
-            All systems operational
-          </p>
         </div>
 
         <div className="site-footer__parent mt-8 flex flex-col items-center justify-center gap-3 pt-8 text-center">
