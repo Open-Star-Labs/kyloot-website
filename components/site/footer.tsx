@@ -8,7 +8,7 @@ export function Footer() {
         <div className="flex flex-col items-center gap-5 text-center">
           <Logo />
           <p className="max-w-md text-sm leading-relaxed text-muted-foreground">
-            KYLOT is a project in development by Open Star Labs.
+            KYLOOT is a project in development by Open Star Labs.
           </p>
           <div className="site-footer__parent mt-4 flex flex-col items-center justify-center gap-3 text-center">
             <span className="text-[10px] font-medium tracking-[0.18em] text-muted-foreground uppercase">Open Star Labs</span>
@@ -23,7 +23,7 @@ export function Footer() {
             </div>
           </div>
           <p className="border-t border-border pt-6 text-xs text-muted-foreground">
-            Open Star Labs · KYLOT
+            Open Star Labs · KYLOOT
           </p>
         </div>
       </div>
