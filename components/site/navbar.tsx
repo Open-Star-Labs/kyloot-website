@@ -1,10 +1,11 @@
 'use client'
 
-import { Info, Menu, X } from 'lucide-react'
+import { ExternalLink, Info, Menu, X } from 'lucide-react'
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
 import { Logo } from '@/components/logo'
 import { ThemeToggle } from '@/components/theme-toggle'
+import { APP_URL } from '@/lib/app-url'
 import { cn } from '@/lib/utils'
 
 const links = [
@@ -49,7 +50,10 @@ export function Navbar() {
 
         <div className="hidden items-center gap-2 md:flex">
           <ThemeToggle />
-          <Link href="#status" className="rounded-full bg-inverse px-4 py-2 text-sm font-medium text-inverse-foreground">In development</Link>
+          <Link href={APP_URL} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full bg-inverse px-4 py-2 text-sm font-medium text-inverse-foreground">
+            Open app
+            <ExternalLink className="size-3.5" aria-hidden="true" />
+          </Link>
         </div>
 
         <div className="flex items-center gap-2 md:hidden">
@@ -83,7 +87,10 @@ export function Navbar() {
               </li>
             ))}
           </ul>
-          <Link href="#status" onClick={() => setOpen(false)} className="rounded-full bg-inverse px-4 py-3 text-center text-sm font-medium text-inverse-foreground">Project in development</Link>
+          <Link href={APP_URL} target="_blank" rel="noreferrer" onClick={() => setOpen(false)} className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-inverse px-4 py-3 text-center text-sm font-medium text-inverse-foreground">
+            Open KYLOOT app
+            <ExternalLink className="size-4" aria-hidden="true" />
+          </Link>
         </div>
       )}
     </header>
