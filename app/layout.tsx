@@ -7,11 +7,11 @@ const geist = Geist({ subsets: ['latin'], variable: '--font-geist' })
 
 export const metadata: Metadata = {
   title: {
-    default: 'KYLOT — Project website',
-    template: '%s · KYLOT',
+    default: 'KYLOOT — Project website',
+    template: '%s · KYLOOT',
   },
   description:
-    'Project website for KYLOT, a project by Open Star Labs. Currently in development.',
+    'Project website for KYLOOT, a project by Open Star Labs. Currently in development.',
   icons: {
     icon: [
       { url: '/kyloot-website/icon-light-32x32.png', media: '(prefers-color-scheme: light)' },
