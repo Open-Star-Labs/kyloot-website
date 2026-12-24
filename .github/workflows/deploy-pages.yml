@@ -1,4 +1,4 @@
-name: Deploy KYLOT website to GitHub Pages
+name: Deploy KYLOOT website to GitHub Pages
 
 on:
   push:
@@ -37,6 +37,8 @@ jobs:
         run: pnpm install --frozen-lockfile
       - name: Build static website
         run: pnpm build
+        env:
+          NEXT_PUBLIC_BASE_PATH: /kyloot-website
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
         with:
