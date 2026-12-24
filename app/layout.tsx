@@ -4,21 +4,21 @@ import { ThemeProvider } from '@/components/theme-provider'
 import './globals.css'
 
 const geist = Geist({ subsets: ['latin'], variable: '--font-geist' })
+const PUBLIC_BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? ''
 
 export const metadata: Metadata = {
   title: {
     default: 'KYLOOT — Project website',
     template: '%s · KYLOOT',
   },
-  description:
-    'Project website for KYLOOT, a project by Open Star Labs. Currently in development.',
+  description: 'Project website for KYLOOT, a project by Open Star Labs. Currently in development.',
   icons: {
     icon: [
-      { url: '/kyloot-website/icon-light-32x32.png', media: '(prefers-color-scheme: light)' },
-      { url: '/kyloot-website/icon-dark-32x32.png', media: '(prefers-color-scheme: dark)' },
-      { url: '/kyloot-website/icon.svg', type: 'image/svg+xml' },
+      { url: `${PUBLIC_BASE_PATH}/icon-light-32x32.png`, media: '(prefers-color-scheme: light)' },
+      { url: `${PUBLIC_BASE_PATH}/icon-dark-32x32.png`, media: '(prefers-color-scheme: dark)' },
+      { url: `${PUBLIC_BASE_PATH}/icon.svg`, type: 'image/svg+xml' },
     ],
-    apple: '/kyloot-website/apple-icon.png',
+    apple: `${PUBLIC_BASE_PATH}/apple-icon.png`,
   },
 }
 
@@ -36,11 +36,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html
-      lang="en"
-      suppressHydrationWarning
-      className={`${geist.variable} bg-background`}
-    >
+    <html lang="en" suppressHydrationWarning className={`${geist.variable} bg-background`}>
       <body className="antialiased">
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
           {children}
