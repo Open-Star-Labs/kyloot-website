@@ -1,6 +1,8 @@
 import Image from 'next/image'
 import { Logo } from '@/components/logo'
 
+const PUBLIC_BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? ''
+
 export function Footer() {
   return (
     <footer className="bg-background">
@@ -14,7 +16,7 @@ export function Footer() {
             <span className="text-[10px] font-medium tracking-[0.18em] text-muted-foreground uppercase">Open Star Labs</span>
             <div className="site-footer__parent-logo relative h-[92px] w-[164px] sm:h-[108px] sm:w-[192px]">
               <Image
-                src="/kyloot-website/brand/photo_2026-12-20_16-57-46.jpg"
+                src={`${PUBLIC_BASE_PATH}/brand/photo_2026-12-20_16-57-46.jpg`}
                 alt="Open Star Labs logo"
                 fill
                 sizes="(max-width: 640px) 164px, 192px"
