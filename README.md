@@ -32,8 +32,8 @@ Make artificial intelligence more accessible, connected, and easier to use.
 **Requirements:** Node.js and pnpm.
 
 ```bash
-git clone https://github.com/Open-Star-Labs/kyloot.git
-cd kyloot
+git clone https://github.com/Open-Star-Labs/kyloot-website.git
+cd kyloot-website
 pnpm install
 pnpm dev
 ```

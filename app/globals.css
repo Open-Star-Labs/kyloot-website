@@ -315,7 +315,7 @@ a {
 }
 ::selection {
   color: #171717;
-  background: rgb(245 78 0 / 18%);
+  background: rgb(0 169 157 / 22%);
 }
 
 @media (max-width: 767px) {
